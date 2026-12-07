@@ -5,8 +5,8 @@ Self-contained Android Web Server & AI-Native Hosting Environment (**ARM64** •
 > **Note**: This repository hosts official public APK releases, changelogs, and documentation only. Source code is maintained privately.
 
 ## Download Latest Release
-- **Version**: `v2.2.0`
-- **APK**: Check the [Releases](https://github.com/techie829-oss/devhost-mobile-releases/releases) tab for `devhost-mobile-v2.2.0.apk` (`arm64-v8a`, Android 7.0+).
+- **Version**: `v2.2.1`
+- **APK**: Check the [Releases](https://github.com/techie829-oss/devhost-mobile-releases/releases) tab for `devhost-mobile-v2.2.1.apk` (`arm64-v8a`, Android 7.0+).
 
 ## Features
 - **Embedded Runtimes**: PHP 8.3, Composer, Node.js 18, npm, Caddy Dual Gateway (`:8080` Dev / `:8081` Prod)
